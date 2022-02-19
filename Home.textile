@@ -9,7 +9,7 @@ Roles:
     6. Deployment ------- Tyson Cox
     7. UI Lead ---------- Scott Brown
     8. Requirements ----- Scott Brown
-    9. Build Master ----- Eric Hill
+    9. Build Master ----- Scott Brown
 
 Team Meetings:
     Wednesday - 12:00-1:00pm (in-person)
