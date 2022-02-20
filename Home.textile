@@ -1,5 +1,11 @@
 Welcome to the cs2263_project wiki!
-Team name: Turing Incomplete 404
+Team name: Turing Incomplete 404 (added 404 because "Turing Incomplete" was already taken)
+====================
+------ Charter -----
+====================
+Project Summary:
+The goal of this project is to recreate the game "Acquire", using industry standards and good practices.
+  
 Roles:
     1. Team Leader ------ Eric Hill
     2. Git Master ------- Eric Hill
@@ -17,11 +23,6 @@ Team Meetings:
 
 Notetaker: Scott Brown
 
-====================
------- Charter -----
-====================
-Project Summary:
-  
 Team Roles:
     1. Team Leader ------ Eric Hill
     2. Git Master ------- Eric Hill
@@ -34,9 +35,16 @@ Team Roles:
     9. Build Master ----- Eric Hill
 
 Communication Methods:
-    Our team will be holding meetings in person and online via Zoom.
-    Our meetings Will be held twice a week. Once on Wednesday from noon to 1pm. 
-    The other meeting will be on Saturday from noon to 1pm.
-    We will keep in constant communication with each other regarding meeting attendance and participation.
-    Our team will...
-    If we have a dispute between team members, we will hold a bracket style fist-fight to resolve the dispute.
+* How will the team hold meetings?
+Our team will be holding meetings in person and online via Discord.
+* When and how often will the team hold meetings?
+Our meetings Will be held twice a week. Once on Wednesday from noon to 1pm. The other meeting will be on Saturday from noon to 1pm.
+* How will the team ensure that members take part in the meetings?
+We will keep in constant communication with each other regarding meeting attendance and participation.
+* How will the team communicate project and design decisions amongst the team members?
+We will keep informed with messages in discord, our weekly meetings, and other github tools.
+* How will the team assign tasks during the project execution?
+We will assign tasks based primarily on the roles each of us are assigned.
+* How will the team resolve disputes between team members?
+If we have a dispute between team members, we will hold a bracket style fist-fight to resolve the dispute.
+More seriously, we will handle disagreements by majority rules, and will try to give deference to the member who holds the role that it is most relevant to the dispute.
