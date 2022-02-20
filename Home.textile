@@ -4,7 +4,7 @@ Team name: Turing Incomplete 404 (added 404 because "Turing Incomplete" was alre
 ------ Charter -----
 ====================
 Project Summary:
-The goal of this project is to recreate the game "Acquire", using industry standards and good practices.
+The goal of this project is to recreate the game "Acquire", using industry standards and good practices learned in class.
   
 Roles:
     1. Team Leader ------ Eric Hill
