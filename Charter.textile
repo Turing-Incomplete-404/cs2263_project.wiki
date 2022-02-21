@@ -4,8 +4,8 @@ Team name: Turing Incomplete 404 (added 404 because "Turing Incomplete" was alre
 ------ Charter -----
 ====================
 Project Summary:
-The goal of this project is to recreate the game "Acquire", using industry standards and good practices learned in class.
-  
+The goal of this project is to recreate the board game “Acquire” in the java programming language, using industry standards and the proper coding conventions our team members have learned in class.  
+
 Team Roles:
     1. Team Leader ------ Eric Hill
     2. Git Master ------- Eric Hill
