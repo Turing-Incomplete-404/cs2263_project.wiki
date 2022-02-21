@@ -6,7 +6,7 @@ Team name: Turing Incomplete 404 (added 404 because "Turing Incomplete" was alre
 Project Summary:
 The goal of this project is to recreate the game "Acquire", using industry standards and good practices learned in class.
   
-Roles:
+Team Roles:
     1. Team Leader ------ Eric Hill
     2. Git Master ------- Eric Hill
     3. Design Lead ------ Eric Hill
@@ -22,17 +22,6 @@ Team Meetings:
     Saturday  - 12:00-1:00pm
 
 Notetaker: Scott Brown
-
-Team Roles:
-    1. Team Leader ------ Eric Hill
-    2. Git Master ------- Eric Hill
-    3. Design Lead ------ Eric Hill
-    4. Dev Lead --------- Tyson Cox
-    5. Testing ---------- Tyson Cox
-    6. Deployment ------- Tyson Cox
-    7. UI Lead ---------- Scott Brown
-    8. Requirements ----- Scott Brown
-    9. Build Master ----- Eric Hill
 
 Communication Methods:
 * How will the team hold meetings?
