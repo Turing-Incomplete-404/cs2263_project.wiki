@@ -24,3 +24,6 @@ Example:
 - If you need more lines for GIVEN, WHEN, or THEN, you can also use the conjunctions AND and BUT.
 
 # Part 04 - Conceptual Design
+
+6. creating conceptual classes from the use cases
+- do in lucidcharts titled "Class Diagram", on conceptual design wiki page
