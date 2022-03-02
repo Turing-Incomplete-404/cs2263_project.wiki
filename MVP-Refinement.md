@@ -9,3 +9,5 @@ These are the minimum requirements for our project:
 - The game must correctly handle stocks and banking
 - Must run in a window using JavaFX
 - The underlying system must have at a minimum of 3 separate instances of design patterns
+- Supports tie events
+- Supports property counting
