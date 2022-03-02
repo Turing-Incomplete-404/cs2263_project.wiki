@@ -18,9 +18,9 @@ These are the requirements for part 2 of the homework:
 including for those cases when exceptions or conditions other than the main flow of the use case can occur.
 
 Example:
-A set of initial circumstances (GIVEN) - the starting condition of the use case
-The event that occurs (WHEN) - this is the starting event of the use case
-The expected result as per the defined behavior of the system (THEN) - this is the expected outcome of the use case
-If you need more lines for GIVEN, WHEN, or THEN, you can also use the conjunctions AND and BUT.
+- A set of initial circumstances (GIVEN) - the starting condition of the use case
+- The event that occurs (WHEN) - this is the starting event of the use case
+- The expected result as per the defined behavior of the system (THEN) - this is the expected outcome of the use case
+- If you need more lines for GIVEN, WHEN, or THEN, you can also use the conjunctions AND and BUT.
 
 # Part 04 - Conceptual Design
