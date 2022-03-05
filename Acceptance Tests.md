@@ -45,6 +45,7 @@ Statement 3
 **THEN**: A merger is triggered and the tile is removed from the player's hand
 
 Statement 4
+
 **GIVEN**: The tile the player wants to place would merge two safe corporations (is unplayable)
 
 **WHEN**: The player tries to play the tile
