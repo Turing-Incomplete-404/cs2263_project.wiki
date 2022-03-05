@@ -22,27 +22,27 @@ Statement 2
 
 Statement 1
 
-**GIVEN**:
+**GIVEN**: The space has no adjacent tiles
 
-**WHEN**:
+**WHEN**: The player plays a tile there
 
-**THEN**:
+**THEN**: The tile is played
 
 Statement 2
 
-**GIVEN**:
+**GIVEN**: The space has one adjacent tile
 
-**WHEN**:
+**WHEN**: The player plays a tile there
 
-**THEN**:
+**THEN**: The tile is added to the corporation of the adjacent tile
 
 Statement 3
 
-**GIVEN**:
+**GIVEN**: The space has two adjacent tiles of different corporations
 
-**WHEN**:
+**WHEN**: The player plays at tile there
 
-**THEN**:
+**THEN**: A merger is triggered
 
 # Buy stocks (3)
 
