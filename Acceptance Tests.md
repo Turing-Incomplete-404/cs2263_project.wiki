@@ -4,27 +4,19 @@ Acceptance tests:
 
 Statement 1
 
-**GIVEN**:
+**GIVEN**: The tile deque contains tiles
 
-**WHEN**:
+**WHEN**: The player goes to draw a tile
 
-**THEN**:
+**THEN**: A tile is removed from the deque, and added to the player's hand
 
 Statement 2
 
-**GIVEN**:
+**GIVEN**: The tile deque is empty
 
-**WHEN**:
+**WHEN**: The player goes to draw a tile
 
-**THEN**:
-
-Statement 3
-
-**GIVEN**:
-
-**WHEN**:
-
-**THEN**:
+**THEN**: The player UI displays that there are no tiles
 
 # Play a tile (2)
 
