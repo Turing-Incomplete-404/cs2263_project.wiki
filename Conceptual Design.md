@@ -1,4 +1,4 @@
 
 # Class diagram
-<img src="images/class_diagram.png" width="300" alt="Class Diagram"/>
+<img src="images/class_diagram.png" alt="Class Diagram"/>
 
