@@ -22,19 +22,34 @@ Statement 2
 
 Statement 1
 
+**GIVEN**: The space has no adjacent tiles
+
+**WHEN**: The player plays a tile there
+
+**THEN**: The tile is played and removed from the player's hand
+
+Statement 2
+
+**GIVEN**: The space has one adjacent tile
+
+**WHEN**: The player plays a tile there
+
+**THEN**: The tile is added to the corporation of the adjacent tile and is removed from the player's hand
+
+Statement 3
+
+**GIVEN**: The space has two adjacent tiles of different corporations
+
+**WHEN**: The player plays a tile there
+
+**THEN**: A merger is triggered and the tile is removed from the player's hand
+
+Statement 4
 **GIVEN**: The tile the player wants to place would merge two safe corporations (is unplayable)
 
 **WHEN**: The player tries to play the tile
 
 **THEN**: The player UI says that the tile is unplayable
-
-Statement 2
-
-**GIVEN**: The tile the player wants to play is playable
-
-**WHEN**: The player tries to play the tile
-
-**THEN**: The tile is removed from the player hand, added to the board, and corporation/merge logic is carried out
 
 # Buy stocks (3)
 
@@ -74,27 +89,19 @@ Statement 4
 
 Statement 1
 
-**GIVEN**:
+**GIVEN**: The game is beginning
 
-**WHEN**:
+**WHEN**: The player selects to hide assets
 
-**THEN**:
+**THEN**: Assets from all players are hidden
 
 Statement 2
 
-**GIVEN**:
+**GIVEN**: The game is beginning
 
-**WHEN**:
+**WHEN**: The player selects to show assets
 
-**THEN**:
-
-Statement 3
-
-**GIVEN**:
-
-**WHEN**:
-
-**THEN**:
+**THEN**: Assets from all players are shown
 
 # Merge Corporations (5)
 
