@@ -17,6 +17,8 @@ Use cases:
 - Count stocks (7)
 - Announce End of Game (8)
 
+![Use Case Diagram](images/use_case.png)
+
 # Drawing a Tile (1)
 
 | Player UI                     	| Player class                                                                                                                                                                        	| Tile Deque                                                                          	|
