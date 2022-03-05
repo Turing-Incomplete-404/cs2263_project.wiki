@@ -18,8 +18,16 @@ Use cases:
 - Announce End of Game (8)
 
 # Drawing a Tile (1)
-(Note: including recycling unplayable tiles)
-table for this use case here:
+
+| Player UI                     	| Player class                                                                                                                                                                        	| Tile Deque                                                                          	|
+|-------------------------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------------------------------------------------------------------------------	|
+| 1. Player signals end of turn 	|                                                                                                                                                                                     	|                                                                                     	|
+|                               	| 2. The player class checks requests a  Tile from the tile container                                                                                                                 	|                                                                                     	|
+|                               	|                                                                                                                                                                                     	| 3. The tile container removes &  returns a tile to the player class  (if not empty) 	|
+|                               	| 4. The player class adds the tile  to the player's tile "hand", and signals  the success to the player                                                                              	|                                                                                     	|
+|                               	| 5. The player class checks if any of the  tile owns are unplayable. If they are,  send them to the unplayable tile container  and request a new tile from the tile deque  for each. 	|                                                                                     	|
+|                               	|                                                                                                                                                                                     	| 6. Provide and remove a tile for  each requested in part 5                          	|
+|                               	| 7. Add the new tiles to the player's "hand"                                                                                                                                         	|                                                                                     	|
 
 # Playing a Tile (2)
 table for this use case here:
