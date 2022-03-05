@@ -74,7 +74,13 @@ Use cases:
 | 4. Present players with defunct stock choice on what to do with stock |                                |
 
 # Defunct Stock Decision (6)
-table for this use case here:
+
+| Player UI                                                      | Game Board                                             | Player                                                |
+|----------------------------------------------------------------|--------------------------------------------------------|-------------------------------------------------------|
+|                                                                | 1. Detects a company has gone  defunct during a merger |                                                       |
+| 2. Present player with choice on what to do with defunct stock |                                                        |                                                       |
+|                                                                |                                                        | 3. Loop over stocks player has until they're all gone |
+|                                                                | 4. Loop over each player until each player is handled  |                                                       |
 
 # Count Stocks (7)
 |                      Player UI                     |                        Player Class                       |                        GameBoard Class                       |
