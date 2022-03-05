@@ -170,24 +170,16 @@ Statement 1
 
 Statement 1
 
-**GIVEN**:
+**GIVEN**: All corporations are safe _or_ a corporation has 41 or more tiles
 
-**WHEN**:
+**WHEN**: A player declares end of game
 
-**THEN**:
+**THEN**: The turn ends, the game ends, then the player with the most money wins
 
 Statement 2
 
-**GIVEN**:
+**GIVEN**: There is an unsafe corporation _and_ no corporation has 41 or more tiles
 
-**WHEN**:
+**WHEN**: A player declares end of game
 
-**THEN**:
-
-Statement 3
-
-**GIVEN**:
-
-**WHEN**:
-
-**THEN**:
+**THEN**: The ui signals this is not an option at the moment
