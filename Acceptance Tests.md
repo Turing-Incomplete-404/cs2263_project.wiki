@@ -3,135 +3,207 @@ Acceptance tests:
 # Drawing Tiles (1)
 
 Statement 1
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 2
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 3
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 # Play a tile (2)
 
 Statement 1
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 2
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 3
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 # Buy stocks (3)
 
 Statement 1
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 2
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 3
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 # Vote on show/hide assets (4)
 
 Statement 1
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 2
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 3
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 # Merge Corporations (5)
 
 Statement 1
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 2
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 3
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 # Defunct Stock Decision (6)
 
 Statement 1
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 2
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 3
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 # Count stocks (7)
 
 Statement 1
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 2
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 3
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 # Announce End of Game (8)
 
 Statement 1
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 2
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
 
 Statement 3
+
 **GIVEN**:
+
 **WHEN**:
+
 **THEN**:
