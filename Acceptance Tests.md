@@ -148,6 +148,14 @@ Statement 3
 
 **THEN**: The player gains 3 Zeta Corp. stock and loses 6 Phoenix Corp. stock
 
+Statement 4
+
+**GIVEN**: A player has 10 stock options for the Quantum Corp. that has been taken over by Hydra Corp., and is being dissolved
+
+**WHEN**: The player decides to sell 4 Quantum Corp. stock for $500 each, and trade 6 Quantum Corp. stock in a 2:1 deal for Hydra Corp. stock
+
+**THEN**: The player makes $2000, loses 10 Quantum Corp. stock, and gains 3 Hydra Corp. stock
+
 # Count stocks (7)
 
 Statement 1
