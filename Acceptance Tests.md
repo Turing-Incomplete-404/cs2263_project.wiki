@@ -74,27 +74,19 @@ Statement 3
 
 Statement 1
 
-**GIVEN**:
+**GIVEN**: The game is beginning
 
-**WHEN**:
+**WHEN**: The player selects to hide assets
 
-**THEN**:
+**THEN**: Assets from all players are hidden
 
 Statement 2
 
-**GIVEN**:
+**GIVEN**: The game is beginning
 
-**WHEN**:
+**WHEN**: The player selects to show assets
 
-**THEN**:
-
-Statement 3
-
-**GIVEN**:
-
-**WHEN**:
-
-**THEN**:
+**THEN**: Assets from all players are shown
 
 # Merge Corporations (5)
 
