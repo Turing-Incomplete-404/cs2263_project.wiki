@@ -134,53 +134,37 @@ Statement 3
 
 Statement 1
 
-**GIVEN**:
+**GIVEN**: A player has 10 stock options for the Sackson Corp. that has been taken over and is being dissolved
 
-**WHEN**:
+**WHEN**: The player decides to hold onto the 10 Sackson stock options
 
-**THEN**:
+**THEN**: The player continues to own 10 stock options in Sackson Corp.
 
 Statement 2
 
-**GIVEN**:
+**GIVEN**: A player has 20 stock options for the America Corp. that has been taken over and is being dissolved
 
-**WHEN**:
+**WHEN**: The player decides to sell the 20 America Corp. stock options and each stock is worth $300
 
-**THEN**:
+**THEN**: The player makes $6,000 and no longer owns the 20 stock options for America Corp.
 
 Statement 3
 
-**GIVEN**:
+**GIVEN**: A player has 6 stock options for the Phoenix Corp. that has been taken over by Zeta Corp., and is being dissolved
 
-**WHEN**:
+**WHEN**: The player decides to trade the 6 Phoenix Corp. stock in a 2:1 deal for Zeta Corp stock
 
-**THEN**:
+**THEN**: The player gains 3 Zeta Corp. stock and loses 6 Phoenix Corp. stock
 
 # Count stocks (7)
 
 Statement 1
 
-**GIVEN**:
+**GIVEN**: 15 stock options for Zeta Corp. are available to purchase
 
-**WHEN**:
+**WHEN**: The player wants to count the amount of available Zeta Corp. stock options
 
-**THEN**:
-
-Statement 2
-
-**GIVEN**:
-
-**WHEN**:
-
-**THEN**:
-
-Statement 3
-
-**GIVEN**:
-
-**WHEN**:
-
-**THEN**:
+**THEN**: The UI reflects that 15 Zeta Corp. are available to purchase
 
 # Announce End of Game (8)
 
