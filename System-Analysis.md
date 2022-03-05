@@ -47,7 +47,12 @@ Use cases:
 table for this use case here:
 
 # Vote for Visibility (4)
-table for this use case here:
+
+| Player UI                                                      | Player Class                                                    |
+|----------------------------------------------------------------|-----------------------------------------------------------------|
+| 1. Asks the player  whether assets should be  shown or hidden  |                                                                 |
+|                                                                | 2. Sets the value in the player class whether assets are hidden |
+| 3. Reads for each other player whether to display their assets |                                                                 |
 
 # Merge Corporations (5)
 table for this use case here:
