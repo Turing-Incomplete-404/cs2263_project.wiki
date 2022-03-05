@@ -22,53 +22,53 @@ Statement 2
 
 Statement 1
 
-**GIVEN**:
+**GIVEN**: The tile the player wants to place would merge two safe corporations (is unplayable)
 
-**WHEN**:
+**WHEN**: The player tries to play the tile
 
-**THEN**:
+**THEN**: The player UI says that the tile is unplayable
 
 Statement 2
 
-**GIVEN**:
+**GIVEN**: The tile the player wants to play is playable
 
-**WHEN**:
+**WHEN**: The player tries to play the tile
 
-**THEN**:
-
-Statement 3
-
-**GIVEN**:
-
-**WHEN**:
-
-**THEN**:
+**THEN**: The tile is removed from the player hand, added to the board, and corporation/merge logic is carried out
 
 # Buy stocks (3)
 
 Statement 1
 
-**GIVEN**:
+**GIVEN**: Stock cost: $500, Funds = $1000, Stock amount: 5, purchases this turn = 3
 
-**WHEN**:
+**WHEN**: The player tries to purchase a stock
 
-**THEN**:
+**THEN**: The system prevents this and sends notice to the player that they can only purchase 3 stocks per turn
 
 Statement 2
 
-**GIVEN**:
+**GIVEN**: Stock cost: $500, Funds = $1000, Stock amount: 0, purchases this turn = 1
 
-**WHEN**:
+**WHEN**: The player tries to purchase a stock
 
-**THEN**:
+**THEN**: The system prevents the purchase and notifies the player that the stocks are out of stock
 
 Statement 3
 
-**GIVEN**:
+**GIVEN**: Stock cost: $500, Funds = $100, Stock amount: 5, purchases this turn = 1
 
-**WHEN**:
+**WHEN**: The player tries to purchase a stock
 
-**THEN**:
+**THEN**: The system prevents the purchase and notifies the player that the they do not have sufficient funds
+
+Statement 4
+
+**GIVEN**: Stock cost: $500, Funds = $1000, Stock amount: 5, purchases this turn = 1
+
+**WHEN**: The player tries to purchase a stock
+
+**THEN**: The funds are updated to $500, the stock count in the player class is incremented by 1, the count in the extra stock collection is set to 4
 
 # Vote on show/hide assets (4)
 
