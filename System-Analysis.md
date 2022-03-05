@@ -17,7 +17,7 @@ Use cases:
 - Count stocks (7)
 - Announce End of Game (8)
 
-![Use Case Diagram](images/use_case.png)
+<img src="images/use_case.png" alt="Use case" width=250/>
 
 # Drawing a Tile (1)
 (Note: including recycling unplayable tiles)
