@@ -77,7 +77,12 @@ Use cases:
 table for this use case here:
 
 # Count Stocks (7)
-table for this use case here:
+|                      Player UI                     |                        Player Class                       |                        GameBoard Class                       |
+|:--------------------------------------------------:|:---------------------------------------------------------:|:------------------------------------------------------------:|
+|   1. Player decides to  count a property's stock.  |                                                           |                                                              |
+|                                                    | 2. Player class asks gameBoard  class for property count. |                                                              |
+|                                                    |                                                           | 3. GameBoard class returns the  property count to Player UI. |
+| 4. The property count is  displayed to the player. |                                                           |                                                              |
 
 # Announce End of Game (8)
 table for this use case here:
