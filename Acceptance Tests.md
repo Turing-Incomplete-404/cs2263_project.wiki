@@ -108,27 +108,19 @@ Statement 2
 
 Statement 1
 
-**GIVEN**:
+**GIVEN**: Two corporations exist nearby each other, with one larger
 
-**WHEN**:
+**WHEN**: A merge occurs between the two
 
-**THEN**:
+**THEN**: The larger corporation absorbs the smaller, and the rest of the merge process is triggered
 
 Statement 2
 
-**GIVEN**:
+**GIVEN**: Two corporations exit nearby each other, both of the same size
 
-**WHEN**:
+**WHEN**: A merge occurs between the two
 
-**THEN**:
-
-Statement 3
-
-**GIVEN**:
-
-**WHEN**:
-
-**THEN**:
+**THEN**: A tie resolution happends, and the rest of the merge process is triggered
 
 # Defunct Stock Decision (6)
 
