@@ -55,7 +55,13 @@ table for this use case here:
 | 3. Reads for each other player whether to display their assets |                                                                 |
 
 # Merge Corporations (5)
-table for this use case here:
+
+| Player UI                                                             | Game Board                     |
+|-----------------------------------------------------------------------|--------------------------------|
+|                                                                       | 1. Calculates winner of merge  |
+| 2. In event of a tie, present the player with choice for winner       |                                |
+|                                                                       | 3. Check for defunct companies |
+| 4. Present players with defunct stock choice on what to do with stock |                                |
 
 # Defunct Stock Decision (6)
 table for this use case here:
