@@ -19,6 +19,6 @@ https://lucid.app/lucidchart/f3688b0f-f566-4071-870d-a01950ade6e9/edit?invitatio
 
 # Class Diagram
 
-<img src="images/rev_clasdiagram.png" alt="Revised Class Diagram"/>
+<img src="images/classdiagramv3.png" alt="Revised Class Diagram"/>
 
 # UI Design
