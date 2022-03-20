@@ -8,6 +8,15 @@ https://lucid.app/lucidchart/f3688b0f-f566-4071-870d-a01950ade6e9/edit?invitatio
 
 # Sequence Diagrams
 
+## Start Game
+<img src="imaages/sequence/startgame.png" alt="Start Game"/>
+
+## Buy Stocks
+<img src="imaages/sequence/buystocks.png" alt="Start Game"/>
+
+## End Turn
+<img src="imaages/sequence/endturn.png" alt="Start Game"/>
+
 # Class Diagram
 
 <img src="images/rev_clasdiagram.png" alt="Revised Class Diagram"/>
