@@ -13,7 +13,7 @@ Use cases:
 - Buy stocks (3)
 - End Turn(4)
 
-<img src="images/use_case.png" alt="Use case" width="300" style="display:block;margin-left:auto;margin-right:auto;width:50%;" />
+<img src="images/usecaseV2.png" alt="Use case" width="300" style="display:block;margin-left:auto;margin-right:auto;width:50%;" />
 
 # Start Game (1)
 | Start UI                    | Game                                       | Game UI                 |
