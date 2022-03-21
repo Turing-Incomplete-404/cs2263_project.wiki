@@ -25,3 +25,10 @@ https://lucid.app/lucidchart/f3688b0f-f566-4071-870d-a01950ade6e9/edit?invitatio
 <img src="images/classdiagramv3.png" alt="Revised Class Diagram"/>
 
 # UI Design
+
+<img src="images/ui/Start_Screen1.PNG"/>
+<img src="images/ui/Start_Screen2.PNG"/>
+<img src="images/ui/Game_MainScreen.PNG"/>
+<img src="images/ui/Game_MainScreen2.PNG"/>
+<img src="images/ui/Merge_Screen1.PNG"/>
+<img src="images/ui/Merge_Screen2.PNG"/>
