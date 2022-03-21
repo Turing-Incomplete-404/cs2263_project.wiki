@@ -11,6 +11,9 @@ https://lucid.app/lucidchart/f3688b0f-f566-4071-870d-a01950ade6e9/edit?invitatio
 ## Start Game
 <img src="images/sequence/startgame.png" alt="Start Game"/>
 
+## Play Tile
+<img src="images/sequence/playtile.png" alt="Play a tile"/>
+
 ## Buy Stocks
 <img src="images/sequence/buystocks.png" alt="Buy Stocks"/>
 
